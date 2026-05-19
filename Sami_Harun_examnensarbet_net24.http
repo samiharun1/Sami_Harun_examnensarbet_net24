@@ -1,0 +1,6 @@
+@Sami_Harun_examnensarbet_net24_HostAddress = http://localhost:5075
+
+GET {{Sami_Harun_examnensarbet_net24_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
